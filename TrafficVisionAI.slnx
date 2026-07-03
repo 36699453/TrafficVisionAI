@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TrafficVisionAI.API/TrafficVisionAI.API.csproj" />
+    <Project Path="src/TrafficVisionAI.Application/TrafficVisionAI.Application.csproj" />
+    <Project Path="src/TrafficVisionAI.Contracts/TrafficVisionAI.Contracts.csproj" />
+    <Project Path="src/TrafficVisionAI.Domain/TrafficVisionAI.Domain.csproj" />
+    <Project Path="src/TrafficVisionAI.Infrastructure/TrafficVisionAI.Infrastructure.csproj" />
+    <Project Path="src/TrafficVisionAI.Shared/TrafficVisionAI.Shared.csproj" />
+  </Folder>
+</Solution>

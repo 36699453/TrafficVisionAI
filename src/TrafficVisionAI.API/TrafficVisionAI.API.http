@@ -1,0 +1,6 @@
+@TrafficVisionAI.API_HostAddress = http://localhost:5043
+
+GET {{TrafficVisionAI.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,11 @@
+D:\Projects\AI-RTO-Surveillance\src\TrafficVisionAI.Shared\bin\Debug\net10.0\TrafficVisionAI.Shared.deps.json
+D:\Projects\AI-RTO-Surveillance\src\TrafficVisionAI.Shared\bin\Debug\net10.0\TrafficVisionAI.Shared.dll
+D:\Projects\AI-RTO-Surveillance\src\TrafficVisionAI.Shared\bin\Debug\net10.0\TrafficVisionAI.Shared.pdb
+D:\Projects\AI-RTO-Surveillance\src\TrafficVisionAI.Shared\obj\Debug\net10.0\TrafficVisionAI.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\AI-RTO-Surveillance\src\TrafficVisionAI.Shared\obj\Debug\net10.0\TrafficVisionAI.Shared.AssemblyInfoInputs.cache
+D:\Projects\AI-RTO-Surveillance\src\TrafficVisionAI.Shared\obj\Debug\net10.0\TrafficVisionAI.Shared.AssemblyInfo.cs
+D:\Projects\AI-RTO-Surveillance\src\TrafficVisionAI.Shared\obj\Debug\net10.0\TrafficVisionAI.Shared.csproj.CoreCompileInputs.cache
+D:\Projects\AI-RTO-Surveillance\src\TrafficVisionAI.Shared\obj\Debug\net10.0\TrafficVisionAI.Shared.dll
+D:\Projects\AI-RTO-Surveillance\src\TrafficVisionAI.Shared\obj\Debug\net10.0\refint\TrafficVisionAI.Shared.dll
+D:\Projects\AI-RTO-Surveillance\src\TrafficVisionAI.Shared\obj\Debug\net10.0\TrafficVisionAI.Shared.pdb
+D:\Projects\AI-RTO-Surveillance\src\TrafficVisionAI.Shared\obj\Debug\net10.0\ref\TrafficVisionAI.Shared.dll

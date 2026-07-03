@@ -1,0 +1,35 @@
+# Build folders
+bin/
+obj/
+
+# Visual Studio
+.vs/
+
+# VS Code
+.vscode/
+
+# User files
+*.user
+*.suo
+
+# Logs
+*.log
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+
+# Publish
+publish/
+
+# Environment
+.env
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Node
+node_modules/
