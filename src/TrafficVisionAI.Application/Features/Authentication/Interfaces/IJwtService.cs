@@ -1,8 +1,8 @@
-using TrafficVisionAI.Domain.Entities;
-
 namespace TrafficVisionAI.Application.Features.Authentication.Interfaces;
+
+using TrafficVisionAI.Domain.Entities;
 
 public interface IJwtService
 {
-    string GenerateToken(User user); 
+    string GenerateToken(User user);
 }
