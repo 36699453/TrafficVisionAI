@@ -19,4 +19,13 @@ public class User : BaseEntity
     public Guid RoleId { get; set; }
 
     public Role? Role { get; set; }
+
+
+public DateTime? LastLoginAt { get; set; }
+
+public bool IsEmailVerified { get; set; } = false;
+
+public string? RefreshToken { get; set; }
+
+public DateTime? RefreshTokenExpiryTime { get; set; }
 }
