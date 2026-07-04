@@ -167,3 +167,6 @@ D:\Projects\AI-RTO-Surveillance\src\TrafficVisionAI.API\obj\Debug\net10.0\refint
 D:\Projects\AI-RTO-Surveillance\src\TrafficVisionAI.API\obj\Debug\net10.0\TrafficVisionAI.API.pdb
 D:\Projects\AI-RTO-Surveillance\src\TrafficVisionAI.API\obj\Debug\net10.0\TrafficVisionAI.API.genruntimeconfig.cache
 D:\Projects\AI-RTO-Surveillance\src\TrafficVisionAI.API\obj\Debug\net10.0\ref\TrafficVisionAI.API.dll
+D:\Projects\AI-RTO-Surveillance\src\TrafficVisionAI.API\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Projects\AI-RTO-Surveillance\src\TrafficVisionAI.API\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Projects\AI-RTO-Surveillance\src\TrafficVisionAI.API\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll

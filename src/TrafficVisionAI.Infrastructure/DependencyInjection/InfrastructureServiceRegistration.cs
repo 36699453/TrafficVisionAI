@@ -24,6 +24,7 @@ public static class InfrastructureServiceRegistration
 
         // Services
         services.AddScoped<IPasswordService, PasswordService>();
+        services.AddScoped<IAuthService, AuthService>();
 
         return services;
     }
