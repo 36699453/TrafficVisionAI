@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TrafficVisionAI.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7745afcf0681140834c9f2322ac4306b3b6ade77")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+900a0bbcc3e2dcae5a969b5a19002eb51133b185")]
 [assembly: System.Reflection.AssemblyProductAttribute("TrafficVisionAI.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TrafficVisionAI.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

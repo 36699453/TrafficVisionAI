@@ -23,8 +23,10 @@ public static class InfrastructureServiceRegistration
         services.AddScoped<IUserRepository, UserRepository>();
 
         // Services
-        services.AddScoped<IPasswordService, PasswordService>();
-        services.AddScoped<IAuthService, AuthService>();
+        // Services
+services.AddScoped<IPasswordService, PasswordService>();
+services.AddScoped<IJwtService, JwtService>();
+services.AddScoped<IAuthService, AuthService>();
 
         return services;
     }

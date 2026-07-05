@@ -3,6 +3,7 @@ using TrafficVisionAI.Application.Features.Authentication.Interfaces;
 using TrafficVisionAI.Application.Interfaces.Repositories;
 using TrafficVisionAI.Domain.Entities;
 
+
 namespace TrafficVisionAI.Infrastructure.Services.Authentication;
 
 public class AuthService : IAuthService
@@ -10,13 +11,17 @@ public class AuthService : IAuthService
     private readonly IUserRepository _userRepository;
     private readonly IPasswordService _passwordService;
 
+    private readonly IJwtService _jwtService;
+
     public AuthService(
-        IUserRepository userRepository,
-        IPasswordService passwordService)
-    {
-        _userRepository = userRepository;
-        _passwordService = passwordService;
-    }
+    IUserRepository userRepository,
+    IPasswordService passwordService,
+    IJwtService jwtService)
+{
+    _userRepository = userRepository;
+    _passwordService = passwordService;
+    _jwtService = jwtService;
+}
 
     public async Task<RegisterResponse> RegisterAsync(RegisterRequest request)
     {
@@ -55,8 +60,39 @@ RoleId = Guid.Parse("1617107C-484A-47AB-854A-EF7FFAB97D3F")
         };
     }
 
-    public Task<LoginResponse> LoginAsync(LoginRequest request)
+    public async Task<LoginResponse> LoginAsync(LoginRequest request)
+{
+    var user = await _userRepository.GetByEmailAsync(request.Email);
+
+    if (user == null)
     {
-        throw new NotImplementedException();
+        return new LoginResponse
+        {
+            Success = false,
+            Message = "Invalid email or password."
+        };
     }
+
+    var passwordValid = _passwordService.VerifyPassword(
+        request.Password,
+        user.PasswordHash);
+
+    if (!passwordValid)
+    {
+        return new LoginResponse
+        {
+            Success = false,
+            Message = "Invalid email or password."
+        };
+    }
+
+    var token = _jwtService.GenerateToken(user);
+
+    return new LoginResponse
+    {
+        Success = true,
+        Message = "Login successful.",
+        Token = token
+    };
+}
 }
