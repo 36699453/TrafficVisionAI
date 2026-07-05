@@ -1,4 +1,5 @@
 using Microsoft.AspNetCore.Mvc;
+using TrafficVisionAI.Application.Features.Cameras.DTOs;
 using TrafficVisionAI.Application.Features.Cameras.Interfaces;
 
 namespace TrafficVisionAI.API.Controllers;
@@ -14,6 +15,7 @@ public class CameraController : ControllerBase
         _cameraService = cameraService;
     }
 
+    // GET: api/Camera
     [HttpGet]
     public async Task<IActionResult> GetAll()
     {
@@ -21,6 +23,7 @@ public class CameraController : ControllerBase
         return Ok(cameras);
     }
 
+    // GET: api/Camera/{id}
     [HttpGet("{id:guid}")]
     public async Task<IActionResult> GetById(Guid id)
     {
@@ -30,5 +33,17 @@ public class CameraController : ControllerBase
             return NotFound();
 
         return Ok(camera);
+    }
+
+    // POST: api/Camera
+    [HttpPost]
+    public async Task<IActionResult> Create(CameraRequest request)
+    {
+        var result = await _cameraService.CreateAsync(request);
+
+        return CreatedAtAction(
+            nameof(GetById),
+            new { id = result.Id },
+            result);
     }
 }
