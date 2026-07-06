@@ -46,4 +46,28 @@ public class CameraController : ControllerBase
             new { id = result.Id },
             result);
     }
+    // PUT: api/Camera/{id}
+[HttpPut("{id:guid}")]
+public async Task<IActionResult> Update(
+    [FromRoute] Guid id,
+    [FromBody] CameraRequest request)
+{
+    var updated = await _cameraService.UpdateAsync(id, request);
+
+    if (!updated)
+        return NotFound();
+
+    return NoContent();
+}
+// DELETE: api/Camera/{id}
+[HttpDelete("{id:guid}")]
+public async Task<IActionResult> Delete([FromRoute] Guid id)
+{
+    var deleted = await _cameraService.DeleteAsync(id);
+
+    if (!deleted)
+        return NotFound();
+
+    return NoContent();
+}
 }

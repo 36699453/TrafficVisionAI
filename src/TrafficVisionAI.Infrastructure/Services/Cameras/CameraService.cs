@@ -73,13 +73,38 @@ public class CameraService : ICameraService
     };
 }
 
-    public Task<bool> UpdateAsync(Guid id, CameraRequest request)
-    {
-        throw new NotImplementedException();
-    }
+    public async Task<bool> UpdateAsync(Guid id, CameraRequest request)
+{
+    var camera = await _cameraRepository.GetByIdAsync(id);
 
-    public Task<bool> DeleteAsync(Guid id)
-    {
-        throw new NotImplementedException();
-    }
+    if (camera == null)
+        return false;
+
+    camera.CameraName = request.CameraName;
+    camera.CameraCode = request.CameraCode;
+    camera.Location = request.Location;
+    camera.Latitude = request.Latitude;
+    camera.Longitude = request.Longitude;
+    camera.RtspUrl = request.RtspUrl;
+    camera.CameraType = request.CameraType;
+    camera.Description = request.Description;
+
+    await _cameraRepository.UpdateAsync(camera);
+    await _cameraRepository.SaveChangesAsync();
+
+    return true;
+}
+
+    public async Task<bool> DeleteAsync(Guid id)
+{
+    var camera = await _cameraRepository.GetByIdAsync(id);
+
+    if (camera == null)
+        return false;
+
+    await _cameraRepository.DeleteAsync(camera);
+    await _cameraRepository.SaveChangesAsync();
+
+    return true;
+}
 }

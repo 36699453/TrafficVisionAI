@@ -9,6 +9,12 @@ using TrafficVisionAI.Infrastructure.Services.Authentication;
 using TrafficVisionAI.Application.Features.Cameras.Interfaces.Repositories;
 using TrafficVisionAI.Application.Features.Cameras.Interfaces;
 using TrafficVisionAI.Infrastructure.Services.Cameras;
+using TrafficVisionAI.Application.Features.Vehicles.Interfaces.Repositories;
+using TrafficVisionAI.Application.Features.Vehicles.Interfaces;
+using TrafficVisionAI.Infrastructure.Services.Vehicles;
+using TrafficVisionAI.Application.Features.Violations.Interfaces.Repositories;
+using TrafficVisionAI.Application.Features.Violations.Interfaces;
+using TrafficVisionAI.Infrastructure.Services.Violations;
 
 
 namespace TrafficVisionAI.Infrastructure.DependencyInjection;
@@ -26,6 +32,8 @@ public static class InfrastructureServiceRegistration
         // Repositories
         services.AddScoped<IUserRepository, UserRepository>();
         services.AddScoped<ICameraRepository, CameraRepository>();
+        services.AddScoped<IVehicleRepository, VehicleRepository>();
+        services.AddScoped<IVehicleService, VehicleService>();
 
         // Services
         // Services
@@ -33,6 +41,8 @@ services.AddScoped<IPasswordService, PasswordService>();
 services.AddScoped<IJwtService, JwtService>();
 services.AddScoped<IAuthService, AuthService>();
 services.AddScoped<ICameraService, CameraService>();
+services.AddScoped<IViolationRepository, ViolationRepository>();
+services.AddScoped<IViolationService, ViolationService>();
 
         return services;
     }
